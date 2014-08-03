@@ -6,7 +6,4 @@ You can obtain the code for these in this repository, as well as view pages 'pub
 
 # The Listings
 
-Just checking.
 
-## Optics and Image
-* [PinholeOpticsBlur](http://davidbrainard.github.io/ColorBookListings/cbOpticsImage/cbPinholeOpticsBlur/cbPinholeOpticsBlur.html).  Illustrates optical blurring for a pinhole eye, with and without diffraction.
