@@ -6,4 +6,3 @@ You can obtain the code for these in this repository, as well as view pages 'pub
 
 # The Listings
 
-
