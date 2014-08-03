@@ -6,5 +6,6 @@ You can obtain the code for these in this repository, as well as view pages 'pub
 
 # The Listings
 
+
 ## Optics and Image
-* [PinholeOpticsBlur](http://davidbrainard.github.io/ColorBookListings/cbOpticsImage/cbPinholeOpticsBlur/cbPinholeOpticsBlur.html).  Illustrates optical blurring for a pinhole eye, with and without diffraction.
+* [cbPinholeOpticsBlur](http://davidbrainard.github.io/ColorBookListings/cbOpticsImage/cbPinholeOpticsBlur/cbPinholeOpticsBlur.html) - Examine size of geometric blur due to a finite pupil and of blur due to diffraction, for a pinhole eye.
