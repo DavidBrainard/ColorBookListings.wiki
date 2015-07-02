@@ -13,4 +13,6 @@ _Figures for optics and image formation chapter._
 ***Note: Script 'cbOpticsImage_Box_AngleToMm' was updated separately on 02-Jul-2015 01:36:32 by nicolas (host name: Ithaka.lan).***
 
 ***Note: Script 'cbOpticsImage_Box_AngleToMm' was updated separately on 02-Jul-2015 01:53:06 by nicolas (host name: Ithaka.lan).***
+
+***Note: Script 'cbOpticsImage_Box_AngleToMm' was updated separately on 02-Jul-2015 02:06:21 by nicolas (host name: Ithaka.lan).***
 * [ cbOpticsImage_Box_AngleToMm ]( https://github.com/DavidBrainard/ColorBookListings/validationdocs/cbOpticsImage/cbOpticsImage_Box_AngleToMm/cbOpticsImage_Box_AngleToMm.html) -  Illustrates calculations converting degrees of visual angle to mm. 
