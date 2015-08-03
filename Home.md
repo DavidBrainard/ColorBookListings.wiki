@@ -8,4 +8,4 @@ Although we release the code under an open source license, the figures themselve
 
 # The Listings
 
-The listings are available [here](ValidationResults), organized by topics.
+The listings are available [here](ValidationResults), organized by topic.
