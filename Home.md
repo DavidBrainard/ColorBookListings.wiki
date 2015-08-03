@@ -13,3 +13,16 @@ as long as attribution is provided on the slide/handout.
 # The Listings
 
 The listings are available [here](ValidationResults), organized by topic.
+
+# Dependencies
+
+The code here was written using a full installation of Matlab (that is, one with all of the toolboxes) and
+may well also rely on the following publicly available toolboxes.
+
+* [Psychtoolbox](http://psychtoolbox.org)
+* [ISETBIO](http://isetbio.org)
+* [BrainardLabToolbox](https://github.com/DavidBrainard/BrainardLabToolbox)
+* [UnitTestToolbox](https://github.com/isetbio/UnitTestToolbox)
+* [SilentSubstitutionToolbox](https://github.com/spitschan/SilentSubstitutionToolbox)
+* [RenderToolbox](http://rendertoolbox.org)
+* [ColorBookToolbox](https://github.com/DavidBrainard/ColorBookToolbox)
